@@ -602,15 +602,16 @@ dialog[id^="project-"] .modal-links a{
 }
 #research-page .card-figure{
   width:100%;
-  height:clamp(118px,9.5vw,155px);
+  aspect-ratio:2048 / 608;
+  height:auto;
   border-radius:8px;
   overflow:hidden;
   border:1px solid rgba(255,255,255,.16);
-  display:flex;align-items:center;justify-content:center;
+  display:block;
   flex-shrink:0;
 }
 #research-page .card-figure img{
-  display:block;width:100%;height:100%;object-fit:contain;
+  display:block;width:100%;height:100%;object-fit:cover;
 }
 #research-page [data-card="0"] .card-figure{background:#ffffff}
 #research-page [data-card="1"] .card-figure{background:#0b1017}
@@ -647,7 +648,6 @@ dialog[id^="project-"] .modal-links a{
 }
 @media(max-width:1024px){
   #research-page .project-grid{grid-template-columns:1fr;gap:20px}
-  #research-page .card-figure{height:clamp(150px,36vw,220px)}
 }
 </style><body class="v1"><header class="site-topbar" aria-label="Site navigation"><a href="#home" data-nav="home" hidden>Home</a><a href="#research" data-nav="research">Research</a><a href="#about" data-nav="about">More about me</a></header><main id="home"><div class="hero"><div><div class="hero-intro"><h1>Sonali Sharma</h1><p class="lead">I am currently a researcher and was previously a Fulbright Scholar at the Stanford Center for Artificial Intelligence in Medicine and Imaging (AIMI), where I study how AI can be applied to medicine. I have an extensive background in healthcare, medical imaging, and genomics research.</p></div><section class="focus">
 <p>My current projects focus on three areas:</p>
